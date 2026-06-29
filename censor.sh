@@ -64,6 +64,10 @@ DOMAINS=(
   "proton.me"
   "github.com"
   "google.com"
+  "vk.com"
+  "ya.ru"
+  "mail.ru"
+  "gov.ru"
 )
 
 AI_DOMAINS=(
